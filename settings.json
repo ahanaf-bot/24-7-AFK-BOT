@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "AFK BOT TokenSmp",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "TopTokens.aternos.me",
+    "port": 57950,
     "version": "1.20.1",
     "try-creative": false
   },
